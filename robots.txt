@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shaurya-dm.github.io/Portfolio-/sitemap.xml

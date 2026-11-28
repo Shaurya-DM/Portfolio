@@ -1,6 +1,47 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Sonu Portfolio</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050B17">
+<meta name="author" content="Sonu">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Sonu is a Data Analyst and Automation Developer in Delhi, building dashboards, intelligent workflows and practical AI integrations using data analytics, Python, SQL and modern web technologies.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://shaurya-dm.github.io/Portfolio-/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Sonu | Professional Portfolio">
+<meta property="og:url" content="https://shaurya-dm.github.io/Portfolio-/">
+<meta property="og:title" content="Sonu | Data Analyst, Automation Developer & AI Integration">
+<meta property="og:description" content="Data analytics, automation development and practical AI integration for smarter business workflows.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sonu | Data Analyst, Automation Developer & AI Integration">
+<meta name="twitter:description" content="Data analytics, automation development and practical AI integration for smarter business workflows.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Sonu | Data Analyst, Automation Developer & AI Integration</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sonu",
+  "url": "https://shaurya-dm.github.io/Portfolio-/",
+  "jobTitle": "Data Analyst and Automation Developer",
+  "description": "Data Analyst and Automation Developer focused on business intelligence, workflow automation and practical AI integration.",
+  "address": {"@type": "PostalAddress", "addressLocality": "Delhi", "addressCountry": "IN"},
+  "sameAs": [
+    "https://www.linkedin.com/in/sonu-461836152",
+    "https://github.com/Shaurya-DM"
+  ],
+  "knowsAbout": [
+    "MIS reporting", "Data analysis", "Data science", "Business intelligence",
+    "Microsoft Excel", "Power Query", "SQL", "Python", "Power BI",
+    "Google Apps Script", "Workflow automation", "AI integration",
+    "Machine learning", "AI engineering foundations", "Web application development"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -18,7 +59,7 @@
   --warm:#FFD166;
   --head:"Anton",Impact,"Arial Narrow",sans-serif;
   --body:"Public Sans",system-ui,sans-serif;
-  --mono:"Public Sans",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
   --code:"JetBrains Mono",ui-monospace,Consolas,monospace;
   color-scheme:dark;
 }
@@ -34,15 +75,37 @@ p{margin:0}
 .eyebrow{font:500 .78rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:.7rem}
 .eyebrow::before{content:"";width:2.2rem;height:2px;background:var(--accent)}
 
-/* preloader runs on CSS alone so the page never stays hidden */
-#pre{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;animation:preOut .5s 1.3s forwards}
-#pre span{font:600 1.1rem var(--mono);color:var(--accent);letter-spacing:.1em}
-#pre span::after{content:"_";animation:blink .6s steps(1) infinite}
-#pre i{position:absolute;left:0;bottom:0;height:3px;background:var(--accent);width:0;animation:load 1.3s ease forwards}
-@keyframes load{to{width:100%}}
-@keyframes preOut{to{opacity:0;visibility:hidden}}
-@keyframes blink{50%{opacity:0}}
-
+/* cinematic portal intro: a brief transition into the portfolio */
+#pre{position:fixed;inset:0;z-index:100;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#102a42 0%,#081522 42%,#02060e 100%);display:grid;place-items:center;padding:1.1rem;animation:preOut .7s 3.45s cubic-bezier(.7,0,.2,1) forwards}
+#pre::before{content:"";position:absolute;z-index:-2;width:min(125vw,70rem);aspect-ratio:1;border-radius:50%;border:1px solid rgba(111,216,238,.24);box-shadow:0 0 0 2.4rem rgba(111,216,238,.025),0 0 0 5rem rgba(111,216,238,.025),0 0 0 8rem rgba(111,216,238,.018),inset 0 0 80px rgba(61,220,151,.08),0 0 100px rgba(54,179,231,.16);animation:portalPulse 3.4s ease-in-out both}
+#pre::after{content:"";position:absolute;inset:-30%;z-index:-1;opacity:.34;background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(111,216,238,.08) 35px),repeating-linear-gradient(90deg,transparent 0 34px,rgba(111,216,238,.07) 35px);mask-image:radial-gradient(ellipse at center,#000 0%,transparent 68%);transform:perspective(500px) rotateX(58deg) scale(1.8);transform-origin:50% 75%;animation:gridTravel 3.4s linear both}
+#pre .loader-shell{position:relative;width:min(100%,32rem);border:1px solid rgba(111,216,238,.32);border-radius:19px;overflow:hidden;background:linear-gradient(145deg,rgba(8,22,38,.94),rgba(3,10,20,.96));box-shadow:0 28px 90px rgba(0,0,0,.56),0 0 70px rgba(45,185,220,.12);font-family:var(--mono);animation:shellArrive .9s .12s cubic-bezier(.16,1,.3,1) both}
+#pre .loader-top{display:flex;align-items:center;gap:.45rem;padding:.85rem 1rem;border-bottom:1px solid rgba(255,255,255,.09);color:#9cb3c9;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}
+#pre .loader-dot{width:.58rem;height:.58rem;border-radius:50%;background:#ff6b6b}#pre .loader-dot:nth-child(2){background:#ffd166}#pre .loader-dot:nth-child(3){background:#3ddc97}
+#pre .loader-title{margin-left:auto}
+#pre .loader-body{position:relative;padding:clamp(1.35rem,5vw,2rem) clamp(1rem,5vw,2rem) 1.55rem}
+#pre .portal-mark{position:absolute;right:1.2rem;top:1.2rem;width:4.4rem;aspect-ratio:1;border:1px solid rgba(111,216,238,.28);border-radius:50%;box-shadow:inset 0 0 18px rgba(111,216,238,.12),0 0 24px rgba(111,216,238,.12);animation:markSpin 5s linear infinite}
+#pre .portal-mark::before,#pre .portal-mark::after{content:"";position:absolute;inset:18%;border:1px solid rgba(61,220,151,.55);border-radius:50%;transform:rotateX(65deg) rotate(35deg)}
+#pre .portal-mark::after{inset:4%;border-color:rgba(111,216,238,.42);transform:rotateY(65deg) rotate(-35deg)}
+#pre .loader-kicker{display:block;max-width:75%;margin:0 0 .75rem;color:#91abc2;font-size:clamp(.58rem,2.4vw,.7rem);line-height:1.8;letter-spacing:.2em;text-transform:uppercase;animation:kickerIn .7s .35s both}
+#pre .loader-brand{max-width:14ch;color:#effaff;font-family:var(--head);font-size:clamp(1.45rem,6.2vw,2.25rem);font-weight:600;line-height:1.16;letter-spacing:.055em;text-transform:uppercase;animation:brandReveal .9s .48s both}
+#pre .loader-tagline{display:inline-flex;align-items:center;gap:.6rem;margin-top:.65rem;color:#6fd8ee;font:500 clamp(.68rem,2.7vw,.82rem) var(--mono);letter-spacing:.2em;text-transform:uppercase;animation:brandReveal .9s .7s both}
+#pre .loader-tagline::before{content:"";width:1.5rem;height:1px;background:#3ddc97;box-shadow:0 0 12px #3ddc97}
+#pre .loader-command{margin-top:1.35rem;color:#a9c1d4;font-size:clamp(.68rem,2.6vw,.8rem);line-height:2}
+#pre .loader-command .prompt{color:#3ddc97}#pre .loader-command .cmd{color:#eaf6f8}
+#pre .loader-command .ok{color:#3ddc97;opacity:0;animation:lineReady .2s forwards}
+#pre .loader-command .ok:nth-child(2){animation-delay:.95s}#pre .loader-command .ok:nth-child(3){animation-delay:1.2s}#pre .loader-command .ok:nth-child(4){animation-delay:1.45s}
+#pre .loader-cursor{display:inline-block;width:.48rem;height:.9rem;margin-left:.18rem;vertical-align:-.12rem;background:var(--accent);animation:blink .65s steps(1) infinite}
+#pre .loader-progress{height:3px;margin-top:1.25rem;background:rgba(255,255,255,.1);overflow:hidden;border-radius:5px}
+#pre .loader-progress i{display:block;width:0;height:100%;background:linear-gradient(90deg,#3ddc97,var(--accent));box-shadow:0 0 12px rgba(111,216,238,.6);animation:load 2.65s cubic-bezier(.2,.7,.2,1) forwards}
+#pre .loader-foot{display:flex;justify-content:space-between;gap:1rem;margin-top:.7rem;color:#6f8aa3;font-size:clamp(.55rem,2.2vw,.65rem);letter-spacing:.1em;text-transform:uppercase}
+@keyframes portalPulse{0%{transform:scale(.48) rotate(-25deg);opacity:0}25%{opacity:.8}75%{transform:scale(1.12) rotate(15deg);opacity:.55}100%{transform:scale(1.42) rotate(28deg);opacity:0}}
+@keyframes gridTravel{0%{background-position:0 0,0 0;opacity:0}25%{opacity:.38}100%{background-position:0 180px,0 0;opacity:0}}
+@keyframes shellArrive{from{opacity:0;transform:translateY(28px) scale(.94);filter:blur(8px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes brandReveal{from{opacity:0;transform:translateY(12px);filter:blur(5px);letter-spacing:.18em}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes markSpin{to{transform:rotate(360deg)}}
+@keyframes kickerIn{from{opacity:0;transform:translateY(7px);letter-spacing:.28em}to{opacity:1;transform:translateY(0);letter-spacing:.2em}}
+@keyframes load{to{width:100%}}@keyframes lineReady{to{opacity:1}}@keyframes preOut{to{opacity:0;visibility:hidden;transform:scale(1.06);filter:blur(8px)}}@keyframes blink{50%{opacity:0}}
 /* header */
 header.top{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);z-index:50;transition:background .35s,border-color .35s,padding .35s;border-bottom:1px solid transparent}
 header.top.solid{background:rgba(15,106,140,.72);backdrop-filter:blur(14px);border-color:rgba(255,255,255,.18)}
@@ -212,6 +275,8 @@ section.s{padding-block:6rem}
 .contact .pill.fill{background:#fff;color:#07283A}
 .contact .pill.ghost:hover{background:#fff;color:#07283A}
 .addr{margin-top:1.4rem;font:500 .85rem var(--mono);color:#b9d3e3;position:relative;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;overflow-wrap:anywhere}
+.addr a{color:inherit;text-decoration:none;text-underline-offset:4px;border-bottom:1px solid rgba(185,211,227,.35)}
+.addr a:hover{color:var(--warm);border-color:var(--warm)}
 footer{padding-block:2rem;background:#04070D;color:var(--muted);font-size:.88rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
 
@@ -533,13 +598,56 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
   .sheet,#md{transition:none}
   *{scroll-behavior:auto!important}
 }
+
+/* Portfolio refinement */
+.skip-link{position:fixed;left:1rem;top:1rem;z-index:120;padding:.7rem 1rem;background:var(--warm);color:#07182c;border-radius:8px;font-weight:700;transform:translateY(-180%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem;margin-top:2rem;padding-left:.9rem;opacity:0;animation:fadeUp .8s 2.3s forwards}
+.hero-actions .pill{border-width:1px}
+.hero-actions .pill.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.hero-actions .pill.ghost:hover{color:#04202B}
+.resume-link{font-size:.88rem;font-weight:600;color:#d8eaf3;text-underline-offset:4px;margin-left:.25rem}
+.resume-link:hover{color:var(--warm)}
+.outcome-grid .nc{align-content:center;gap:.65rem;min-height:12rem;padding:1.5rem}
+.outcome-grid .outcome{font:400 clamp(1.2rem,2vw,1.55rem)/1.15 var(--head);letter-spacing:.03em;text-transform:uppercase;color:#fff}
+.outcome-grid p{max-width:25ch;color:#e1f0f5;font-size:.88rem;line-height:1.5}
+.contact-form{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:.9rem;max-width:48rem;margin-top:2rem}
+.contact-form label{display:grid;gap:.35rem;color:#e1f0f5;font-size:.82rem;font-weight:600}
+.contact-form label.full{grid-column:1/-1}
+.contact-form input,.contact-form textarea{width:100%;font:inherit;color:#fff;background:rgba(3,15,29,.45);border:1px solid rgba(255,255,255,.3);border-radius:9px;padding:.8rem .9rem;min-width:0}
+.contact-form textarea{min-height:7rem;resize:vertical}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--warm);outline-offset:2px}
+.contact-form button{justify-self:start;cursor:pointer}
+.form-note{grid-column:1/-1;color:#c5dce8;font-size:.78rem}
+@media(max-width:36rem){.contact-form{grid-template-columns:1fr}.contact-form label.full,.form-note{grid-column:auto}.hero-actions{padding-left:0}.resume-link{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.hero-actions,.hero-signature{animation:none;opacity:1}.hero-signature .signature-note::after{animation:none;transform:scaleX(1)}#pre{animation:preOut .2s .35s forwards}#pre::before,#pre::after,#pre .portal-mark{animation:none}#pre .loader-shell,#pre .loader-kicker,#pre .loader-brand,#pre .loader-tagline{animation:none;opacity:1;transform:none;filter:none}#pre .loader-command .ok{animation:none;opacity:1}#pre .loader-progress i{animation:none;width:100%}.skip-link{transition:none}}
 </style>
+</head>
+<body>
+<div id="pre" aria-hidden="true">
+  <div class="loader-shell">
+    <div class="loader-top"><i class="loader-dot"></i><i class="loader-dot"></i><i class="loader-dot"></i><span class="loader-title">ENTERING A NEW EXPERIENCE</span></div>
+    <div class="loader-body">
+      <div class="portal-mark" aria-hidden="true"></div>
+      <div class="loader-kicker">A little creativity. A lot of curiosity.</div>
+      <div class="loader-brand">The Person Behind the Work</div>
+      <div class="loader-tagline">Minimal &amp; Creative</div>
+      <div class="loader-command">
+        <div><span class="prompt">$</span> <span class="cmd">opening a new perspective...</span></div>
+        <div class="ok"><span class="prompt">[ OK ]</span> connecting ideas to possibilities</div>
+        <div class="ok"><span class="prompt">[ OK ]</span> bringing data to life</div>
+        <div class="ok"><span class="prompt">[ OK ]</span> building what comes next<span class="loader-cursor"></span></div>
+      </div>
+      <div class="loader-progress"><i></i></div>
+      <div class="loader-foot"><span>Crossing into the experience</span><span>Almost there</span></div>
+    </div>
+  </div>
+</div>
 
-<div id="pre" aria-hidden="true"><span>loading portfolio</span><i></i></div>
-
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="top" id="hd">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Sonu, home"><span class="nm">SONU</span><span class="sb">MIS and automation</span></a>
+    <a class="brand" href="#top" aria-label="Sonu, home"><span class="nm">SONU</span><span class="sb">DATA · AUTOMATION · AI</span></a>
     <nav class="main" aria-label="Main">
       <a href="#about">About</a>
       <a href="#demo">Live demos</a>
@@ -548,23 +656,30 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
       <a href="#experience">Experience</a>
       <a class="pill fill" href="#contact">Contact</a>
     </nav>
-    <button class="burger" id="bg" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <button class="burger" id="bg" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </header>
 
+<main id="main">
 <section class="hero" id="top">
   <canvas id="code" aria-hidden="true"></canvas>
   <div class="wrap">
+    <div class="hero-signature"><span class="signature-main">The Person Behind the Work</span><span class="signature-sep">/</span><span class="signature-note">Minimal &amp; Creative</span></div>
+    <div class="eyebrow">Data Analyst · Automation Developer · AI Integration</div>
     <h1 aria-label="Adding value through automation">
-      <span class="ln"><span style="--i:0">Adding value through</span></span>
-      <span class="ln"><span style="--i:1"><em>automation</em></span></span>
+      <span class="ln"><span style="--i:0">Intelligent systems.</span></span>
+      <span class="ln"><span style="--i:1"><em>Better operations.</em></span></span>
     </h1>
     <i class="hl"></i>
-    <p class="sub">Sonu, MIS Analyst and Automation Developer in Delhi. I build the dashboards, trackers and web tools operations teams run on, with 5+ years across architecture, real estate and large-scale warehouse operations.</p>
-    <div class="cta"><a class="explore" href="#projects">Explore more <b>+</b></a></div>
+    <p class="sub">I’m Sonu — a Data Analyst and Automation Developer focused on turning complex data into clear insights, building practical software tools and integrating AI into real business workflows. I combine analytics, coding and automation to create solutions that save time and support better decisions.</p>
+    <div class="hero-actions">
+      <a class="pill fill" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+      <a class="pill ghost" href="#contact">Let’s work together</a>
+      <a class="resume-link" href="mailto:Sonusah324@gmail.com?subject=Resume%20request">Request resume</a>
+    </div>
   </div>
   <a class="scrollcue" href="#about">Explore<i></i></a>
-  <div class="live">AI is writing code, live</div>
+  <div class="live">DATA ANALYTICS · AUTOMATION · AI / ML</div>
 </section>
 
 <div class="marquee" aria-label="Tools">
@@ -577,7 +692,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
       <span class="wm" aria-hidden="true">About</span>
       <div class="eyebrow">Who I am</div>
       <h2 class="line-grow">From warehouse floor data to working software</h2>
-      <p class="big" style="margin-top:1.4rem">I build the dashboards, trackers and web tools operations teams run on. At <b>Amazon</b> I grew from Associate to Supervisor to APM Planner, reporting maintenance KPIs. Today I am a Data Analyst at <b>Studio Arc Sense</b>, automating reports across architecture and interior design projects. Tap any project below to see how it works.</p>
+      <p class="big" style="margin-top:1.4rem">I build the dashboards, trackers and web tools operations teams run on. At <b>Amazon</b> I grew from Associate to Supervisor to APM Planner, reporting maintenance KPIs. Today I work as an <b>MIS Executive at Studio Arch Sense</b>, building reports, dashboards and workflow automations for architecture and interior design projects. Tap any project below to see how it works.</p>
+      <p class="big about-follow" style="margin-top:1rem">My learning path also covers <b>data analytics, data science, Python, SQL, Power BI, machine learning and AI engineering foundations</b>. I’m pursuing an MSc in Artificial Intelligence and Machine Learning, with a practical interest in connecting AI models and APIs to real business workflows.</p>
       <div class="pillars">
         <div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="#6FD8EE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V12M12 20V5M19 20V9"/></svg><h4>MIS and reporting</h4><p>KPI dashboards in Sheets, Excel and Power BI.</p></div>
         <div class="rv" style="--d:.1s"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD166" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h13M12 8l4 4-4 4"/><path d="M20 6v12"/></svg><h4>Automation</h4><p>Apps Script, Power Query and WhatsApp alerts that run unattended.</p></div>
@@ -603,8 +719,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <section class="s demo" id="demo">
   <div class="wrap">
     <div class="sech">
-      <div class="rvl"><span class="wm" aria-hidden="true">Live</span><div class="eyebrow">See it work</div><h2 class="line-grow">Real systems, running</h2></div>
-      <p class="rv">Sample data, same logic as the systems I built for operations teams. Pick one or let it play.</p>
+      <div class="rvl"><span class="wm" aria-hidden="true">Live</span><div class="eyebrow">See it work</div><h2 class="line-grow">Interactive walkthroughs</h2></div>
+      <p class="rv">Illustrative sample data demonstrates the workflow and interface. Choose a walkthrough to explore how the process works.</p>
     </div>
     <div class="dgrid">
       <div class="dtabs rv" id="dtabs" role="tablist" aria-label="Live demos"></div>
@@ -617,26 +733,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
   </div>
 </section>
 
-<section class="s numsec" id="numbers">
+<section class="s numsec" id="approach">
   <div class="wrap">
-    <div class="sech"><div class="rvl"><span class="wm" aria-hidden="true">Statistics</span><h2 class="line-grow" style="margin-top:2.6rem">My work in numbers</h2></div></div>
-    <div class="ngrid">
-      <div class="ncol">
-        <div class="nc rv"><svg viewBox="0 0 64 64" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="19" stroke="#fff"/><path d="M32 19v13l9 5" stroke="#FFD166"/><path d="M32 8v4M32 52v4M8 32h4M52 32h4" stroke="#fff"/></svg></div>
-        <div class="nc stat rv"><b data-to="5" data-suf="+">0</b><span>Years experience</span></div>
-      </div>
-      <div class="ncol">
-        <div class="nc rv" style="--d:.1s"><svg viewBox="0 0 64 64" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10l14 7v15l-14 7-14-7V17z" stroke="#FFD166"/><path d="M18 17l14 7 14-7M32 24v15" stroke="#FFD166"/><path d="M12 36c-2 8 1 14 6 19M52 36c2 8-1 14-6 19M12 36c3-2 6 0 8 4M52 36c-3-2-6 0-8 4" stroke="#fff"/></svg></div>
-        <div class="nc stat rv" style="--d:.1s"><b data-to="PCOUNT" data-suf="+">0</b><span>Projects built</span></div>
-      </div>
-      <div class="ncol">
-        <div class="nc rv" style="--d:.2s"><svg viewBox="0 0 64 64" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v40h40" stroke="#fff"/><path d="M18 22l11 11 8-6 13 14" stroke="#FFD166"/><path d="M41 43h9v-9" stroke="#FFD166"/></svg></div>
-        <div class="nc stat rv" style="--d:.2s"><b data-to="40" data-suf="%">0</b><span>Less manual effort</span></div>
-      </div>
-      <div class="ncol">
-        <div class="nc rv" style="--d:.3s"><svg viewBox="0 0 64 64" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8l17 6v15c0 13-8 21-17 26-9-5-17-13-17-26V14z" stroke="#fff"/><path d="M23 32l7 7 12-14" stroke="#FFD166"/></svg></div>
-        <div class="nc stat rv" style="--d:.3s"><b data-to="15" data-suf="%">0</b><span>Less downtime</span></div>
-      </div>
+    <div class="sech"><div class="rvl"><span class="wm" aria-hidden="true">Approach</span><h2 class="line-grow" style="margin-top:2.6rem">Built for practical outcomes</h2></div></div>
+    <div class="ngrid outcome-grid">
+      <article class="nc rv"><span class="outcome">Clearer reporting</span><p>Bring scattered operational information into consistent views.</p></article>
+      <article class="nc rv" style="--d:.1s"><span class="outcome">Less repetition</span><p>Automate recurring updates, calculations and notifications.</p></article>
+      <article class="nc rv" style="--d:.2s"><span class="outcome">Reliable workflows</span><p>Make ownership, status and next steps easier to follow.</p></article>
+      <article class="nc rv" style="--d:.3s"><span class="outcome">Better visibility</span><p>Help teams spot delays, exceptions and trends sooner.</p></article>
     </div>
   </div>
 </section>
@@ -647,7 +751,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
       <div class="rvl">
         <span class="wm" aria-hidden="true">Projects</span>
         <div class="eyebrow">Selected work</div>
-        <h2 class="line-grow">Four layers of work, from public sites to data engines</h2>
+        <h2 class="line-grow">Selected work across business tools, reporting and automation</h2>
       </div>
       <div class="tabs rv" id="tabs" role="tablist" aria-label="Project layers"></div>
     </div>
@@ -660,6 +764,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
   <div class="wrap">
     <div class="sech"><div class="rvl"><span class="wm" aria-hidden="true">Services</span><div class="eyebrow">Services</div><h2 class="line-grow">What I can build for you</h2></div></div>
     <div class="svc">
+      <article class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="#6FD8EE" stroke-width="1.7" stroke-linecap="round"><path d="M4 19V5M4 19h17M8 15l3-4 3 2 5-7"/></svg><h3>Data analytics and business intelligence</h3><p>Turn operational data into useful analysis, KPI views and decision-ready dashboards with Excel, SQL, Python and Power BI.</p></article>
       <article class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="#6FD8EE" stroke-width="1.7" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20V9"/></svg><h3>MIS dashboards and automated reports</h3><p>Google Sheets and Excel dashboards that update on their own, with KPI reporting.</p></article>
       <article class="rv" style="--d:.08s"><svg viewBox="0 0 24 24" fill="none" stroke="#6FD8EE" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3>Task, attendance and team systems</h3><p>Role-based logins, overdue alerts by email and WhatsApp, GPS and selfie check-ins.</p></article>
       <article class="rv" style="--d:.16s"><svg viewBox="0 0 24 24" fill="none" stroke="#6FD8EE" stroke-width="1.7" stroke-linecap="round"><path d="M3 16h18l-3 4H6zM12 4v10M12 4l6 8h-6"/></svg><h3>Operations trackers</h3><p>Shipments, vessels, tanks, sales and billing in one clear view.</p></article>
@@ -674,16 +779,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
     <div>
       <div class="rvl"><span class="wm" aria-hidden="true">Career</span><div class="eyebrow">Experience</div><h2 class="line-grow" style="font-size:clamp(1.9rem,4.4vw,3rem);margin-top:1rem">Where I have worked</h2></div>
       <div class="tl" style="margin-top:2.5rem">
-        <article class="rv"><div class="when">JAN 2026 TO PRESENT</div><h3>Data Analyst, Studio Arc Sense</h3><p>MIS reports, real-time Google Sheets dashboards and Apps Script automation across architecture and interior design projects.</p></article>
-        <article class="rv"><div class="when">2021 TO 2025</div><h3>Operations Data Analyst (APM Planner), Amazon</h3><p>Grew from Associate to Supervisor to APM Planner. Reported MTTR, MTBF and downtime, automated reports with Power Query, and analysed spare parts demand.</p></article>
+        <article class="rv"><div class="when">JAN 2026 TO PRESENT</div><h3>MIS Executive, Studio Arch Sense</h3><p>MIS reports, real-time Google Sheets dashboards and Apps Script automation across architecture and interior design projects.</p></article>
+        <article class="rv"><div class="when">2021 TO 2025</div><h3>Operations · Supervisor · APM Planner, Amazon</h3><p>Grew from Associate to Supervisor to APM Planner. Reported MTTR, MTBF and downtime, automated reports with Power Query, and analysed spare parts demand.</p></article>
         <article class="rv"><div class="when">2019 TO 2021</div><h3>Loan Sales Executive and Data Entry, Dhan-Sanchai Co-operative</h3><p>Client onboarding, KYC and loan records, and disbursal coordination.</p></article>
-        <article class="rv"><div class="when">EDUCATION</div><h3>BA, University of Delhi</h3><p>Data Science Professional Certificate, Ducat Institute (ongoing): SQL, Python, Power BI, Statistics.</p></article>
+        <article class="rv"><div class="when">EDUCATION & PROFESSIONAL LEARNING</div><h3>BA, University of Delhi</h3><p><b>Pursuing:</b> MSc in Artificial Intelligence and Machine Learning.</p><p><b>Completed:</b> Data Science Professional Course, Ducat Institute — Python, SQL, Power BI and Statistics.</p></article>
       </div>
     </div>
     <div>
       <div class="rvl"><div class="eyebrow">Tools</div><h2 class="line-grow" style="font-size:clamp(1.9rem,4.4vw,3rem);margin-top:1rem">My toolkit</h2></div>
       <div class="tools" id="toolbox"></div>
-      <p class="learn rv">Learning now: <b>SQL</b> and <b>Power BI</b>.</p>
+      <p class="learn rv">Currently deepening: <b>SQL</b>, <b>Power BI</b> and practical AI / ML applications.</p>
     </div>
   </div>
 </section>
@@ -694,33 +799,42 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
     <h2 class="rv" style="margin-top:1rem">Tell me what your team does by hand today</h2>
     <p class="lead rv">I will tell you what can be automated, and show you a working demo first.</p>
     <div class="cta rv">
-      <a class="pill fill" href="https://wa.me/917827625116">WhatsApp +91 78276 25116</a>
-      <a class="pill ghost" href="mailto:Sonusah324@gmail.com">Send an email</a>
-      <a class="pill ghost" href="https://www.linkedin.com/in/sonu-461836152">LinkedIn</a>
+      <a class="pill fill" href="https://wa.me/917827625116" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a class="pill ghost" href="mailto:Sonusah324@gmail.com">Email</a>
+      <a class="pill ghost" href="https://www.linkedin.com/in/sonu-461836152" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="pill ghost" href="https://github.com/Shaurya-DM" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
-    <div class="addr"><span>Sonusah324@gmail.com</span><span>+91 78276 25116</span></div>
+    <form class="contact-form rv" id="contactForm">
+      <label>Your name<input name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></label>
+      <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com"></label>
+      <label class="full">What would you like to build?<textarea name="message" required maxlength="2000" placeholder="Tell me about the workflow, dashboard or application you need."></textarea></label>
+      <button class="pill fill" type="submit">Prepare enquiry email <span aria-hidden="true">↗</span></button>
+      <p class="form-note" id="formNote">This form opens your email application with a prepared message. It does not send or store your details on this website.</p>
+    </form>
+    <div class="addr"><a href="mailto:Sonusah324@gmail.com">Sonusah324@gmail.com</a><a href="tel:+917827625116">+91 78276 25116</a></div>
   </div>
 </section>
 
-<footer><div class="wrap"><span>&copy; 2026 Sonu</span><span>MIS Analyst and Automation Developer, Delhi</span></div></footer>
+</main>
+<footer><div class="wrap"><span>&copy; 2026 Sonu</span><span>Data Analyst · Automation Developer · AI Integration, Delhi</span></div></footer>
 
-<div id="menu" aria-hidden="true">
+<nav id="menu" aria-label="Mobile navigation" aria-hidden="true">
   <a href="#about" style="--i:0">About</a>
   <a href="#demo" style="--i:1">Live demos</a>
   <a href="#projects" style="--i:2">Projects</a>
   <a href="#services" style="--i:3">Services</a>
   <a href="#experience" style="--i:4">Experience</a>
   <a href="#contact" style="--i:5">Contact</a>
-</div>
+</nav>
 <button class="fab" id="fabTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="#07283A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"/></svg></button>
-<a class="fab" id="fabWa" href="https://wa.me/917827625116" aria-label="WhatsApp Sonu"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></a>
+<a class="fab" id="fabWa" href="https://wa.me/917827625116" aria-label="WhatsApp Sonu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></a>
 <div id="md" aria-hidden="true"><div class="sheet" role="dialog" aria-modal="true" aria-label="Project details"><button id="x" type="button" aria-label="Close">&times;</button><div id="an" aria-live="off"></div><div id="dt"></div></div></div>
 
 <script>
 var P=[
 [0,"Arc Sense MIS dashboard","Dashboard","Project tracking, budget monitoring and team performance with real-time dashboards and auto-updating trackers.","Google Sheets, Apps Script","bars"],
-[0,"Maintenance KPI dashboard","Dashboard","MTTR, MTBF, downtime and preventive vs reactive ratios for warehouse operations. Contributed to a 15% drop in unplanned downtime.","Excel, Pivot charts, Power Query","bars"],
-[0,"Reporting automation pipeline","Automation","Weekly and monthly operations reports automated, cutting manual effort by about 40%.","Power Query, Macros","stream"],
+[0,"Maintenance KPI dashboard","Dashboard","MTTR, MTBF, downtime and preventive vs reactive ratios for warehouse operations.","Excel, Pivot charts, Power Query","bars"],
+[0,"Reporting automation pipeline","Automation","Weekly and monthly operations reports organised and automated using repeatable query and macro workflows.","Power Query, Macros","stream"],
 [0,"Spare parts inventory analysis","Analysis","Slow-moving vs critical stock, stock-out risks and reorder points across warehouses.","Excel","rows"],
 [1,"TaskFlow task dashboard","Apps Script","Role-based task management with email, daily overdue and WhatsApp deadline reminders.","Apps Script, Sheets, Meta WhatsApp Cloud API","flow"],
 [1,"Employee attendance system","Apps Script","GPS-verified check-in and out with selfie capture saved to Drive, plus an admin dashboard.","Apps Script, Google Drive","pin"],
@@ -773,7 +887,7 @@ var LAY=[
 {n:"Surface",s:"What everyone sees.",c:"#7BE0FF",chip:"Looks simple. Built carefully.",b:"Public-facing pages built for visitors and clients.",k:["Arc Sense website","Silver Petrochemicals website","JavaScript learning site","Apps Script login system"]},
 {n:"Deep",s:"Behind the login.",c:"#5FB0FF",chip:"Not scary. Just private.",b:"Teams, tasks and client records that need a login or a role.",k:["TaskFlow task dashboard","Employee attendance system","Role-based login system","Task Ledger (MDVK Group)","Sales CRM","ClientFlow","CD-02D billing flow","Publishing tracker","Multi-user delegation system","Task checklist system","Form-routing system"]},
 {n:"Deeper",s:"Where operations run.",c:"#FF8A5C",chip:"Every step tracked.",b:"Shipments, vessels and tanks, with checklists, dropdowns and date filters.",k:["Flow Management System","Document verification checklist","Import container tracker","Vessel fleet tracker","Vessel tank master","Fleet tank consolidation","Tank capacity tracker","T/L shortage logger","Vendor help ticket tracker"]},
-{n:"Deepest",s:"The data and automation engine.",c:"#B891FF",chip:"The deeper you go, the more it automates.",b:"KPIs, reports and AI answers that run without anyone pressing a button.",k:["Arc Sense MIS dashboard","Maintenance KPI dashboard","Reporting automation pipeline","Spare parts inventory analysis","Lead capture pipeline","Material Sales Tracker","Oil and solvent sales tracker","Sales summary fix","Expense tracker"]}
+{n:"Deepest",s:"The data and automation engine.",c:"#B891FF",chip:"The deeper you go, the more the workflow connects.",b:"KPIs, reports and AI answers that run without anyone pressing a button.",k:["Arc Sense MIS dashboard","Maintenance KPI dashboard","Reporting automation pipeline","Spare parts inventory analysis","Lead capture pipeline","Material Sales Tracker","Oil and solvent sales tracker","Sales summary fix","Expense tracker"]}
 ];
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
 function icon(k,c){return '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="'+c+'" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[k]+'</svg>'}
@@ -783,7 +897,7 @@ function icon(k,c){return '<svg viewBox="0 0 24 24" width="24" height="24" fill=
 var PV={
 "Arc Sense MIS dashboard":{k:"chart",m:"Overview|Projects|Budget|Team|Reports",s:"Open projects=12|Done=34|Budget used=68%|Overdue=3",t:"Monthly progress",n:"Villa project leads progress|3 tasks are overdue|Budget is within plan"},
 "Maintenance KPI dashboard":{k:"chart",m:"Overview|Assets|Downtime|PM plan",s:"MTTR=2.4 h|MTBF=186 h|PM ratio=72%|Breakdowns=9",t:"Downtime hours by week",n:"Conveyor 3 needs attention|PM ratio is improving|2 repairs open"},
-"Reporting automation pipeline":{k:"flow",m:"Pipeline|Sources|Reports|Log",s:"Raw sheets=5|Manual effort=-40%|Reports=Weekly|Errors=0",t:"Building the weekly report",n:"Collect files|Load query|Clean rows|Merge|Totals|Pivot|Format|Send report"},
+"Reporting automation pipeline":{k:"flow",m:"Pipeline|Sources|Reports|Log",s:"Raw sheets=5|Manual steps=Automated|Reports=Weekly|Errors=0",t:"Building the weekly report",n:"Collect files|Load query|Clean rows|Merge|Totals|Pivot|Format|Send report"},
 "Spare parts inventory analysis":{k:"table",m:"Stock|Critical|Reorder|Usage",s:"Parts=240|Critical=18|Slow moving=41|Reorder=7",t:"Part|Stock|Months cover|Status",n:"Bearing 6204|6|1.2|!Reorder;V-belt B52|24|4.0|OK;Motor 5 HP|1|0.8|!Reorder;Oil seal|80|11|?Slow;Sensor M18|9|2.5|OK"},
 "TaskFlow task dashboard":{k:"table",m:"Dashboard|My tasks|Overdue|Ask AI",s:"Open=14|Done=52|Due today=4|Overdue=2",t:"Task|Owner|Due|Status",n:"Site drawing review|Amit|Today|?In progress;Vendor quotation|Neha|Yesterday|!Overdue;Material approval|Rohan|Mon|Done;Client MOM mail|Priya|Tue|Done;Billing follow-up|Kunal|Wed|?In progress"},
 "Employee attendance system":{k:"map",m:"Check in|Today|Selfies|Admin",s:"Present=21|Late=2|Absent=1|On site=19",t:"GPS check-in",n:"Priya, 09:15|Site A, 28 m away|Selfie saved to Drive|GPS verified"},
@@ -854,7 +968,7 @@ function pvWatch(root){
 var tabs=document.getElementById("tabs"),cards=document.getElementById("cards"),li=document.getElementById("li"),curL=0;
 function showLayer(i){
   curL=i;var L=LAY[i];
-  Array.prototype.forEach.call(tabs.children,function(t,j){t.setAttribute("aria-selected",j===i?"true":"false")});
+  Array.prototype.forEach.call(tabs.children,function(t,j){t.setAttribute("aria-selected",j===i?"true":"false");t.setAttribute("tabindex",j===i?"0":"-1")});
   li.style.setProperty("--c",L.c);cards.style.setProperty("--c",L.c);
   li.innerHTML='<h3>'+L.n+'</h3><p>'+esc(L.s)+' '+esc(L.b)+'</p><em>'+esc(L.chip)+'</em>';
   cards.innerHTML="";
@@ -869,8 +983,10 @@ function showLayer(i){
   pvWatch(cards);
 }
 LAY.forEach(function(L,i){
-  var t=document.createElement("button");t.type="button";t.className="tab";t.setAttribute("role","tab");t.textContent=L.n;t.style.setProperty("--c",L.c);
-  t.addEventListener("click",function(){showLayer(i)});tabs.appendChild(t);
+  var t=document.createElement("button");t.type="button";t.className="tab";t.setAttribute("role","tab");t.setAttribute("aria-selected","false");t.setAttribute("tabindex",i===0?"0":"-1");t.textContent=L.n;t.style.setProperty("--c",L.c);
+  t.addEventListener("click",function(){showLayer(i)});
+  t.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();var next=(i+(e.key==="ArrowRight"?1:-1)+LAY.length)%LAY.length;tabs.children[next].focus();showLayer(next)}});
+  tabs.appendChild(t);
 });
 showLayer(0);
 
@@ -899,8 +1015,8 @@ lock:["User types email and password","Apps Script / server checks it, reads the
 web:["Visitor opens the studio website","Hero, models and gallery load in order","Visitor browses work and sends an enquiry"],
 code:["Lesson: JavaScript arrays","Learner edits code in the page","Output shows instantly, then next lesson"]};
 var PO={
-"Maintenance KPI dashboard":["Downtime log: asset, start, end, type","Pivot and Power Query work out MTTR and MTBF","Chart shows weak assets. Unplanned downtime down 15%"],
-"Reporting automation pipeline":["Monday: five raw sheets to merge by hand","Power Query and macro merge, clean and total them","Weekly report ready. About 40% less manual effort"],
+"Maintenance KPI dashboard":["Downtime log: asset, start, end, type","Pivot and Power Query work out MTTR and MTBF","Chart highlights assets with the highest downtime"],
+"Reporting automation pipeline":["Monday: five raw sheets to merge by hand","Power Query and macro merge, clean and total them","Weekly report assembled through a repeatable workflow"],
 "Spare parts inventory analysis":["Stock list plus monthly usage per part","Cover = stock / monthly use, critical parts flagged","Reorder list: parts with under 2 months cover"],
 "Material Sales Tracker":["Entry: Naphtha, Party C, truck, 96 MT","Totals by product and party update by themselves","Manager asks Gemini and gets a report"],
 "Flow Management System":["Shipment starts: 29 document steps to follow","Each step stamps date and time when ticked","Dashboard shows which step is stuck and where"],
@@ -911,7 +1027,7 @@ function stopStory(){stT.forEach(clearTimeout);stT=[]}
 function runStory(p){
   stopStory();
   var n=ST[p[5]]||ST.flow,pk=PO[p[1]]||PK[p[5]]||PK.flow,lab=["Input","Automation","Result"],ic=["rows","code",p[5]];
-  var h='<div class="sq">How it works, in 3 steps</div><div class="pipe">';
+  var h='<div class="sq">Illustrative workflow · sample data</div><div class="pipe">';
   for(var i=0;i<3;i++){h+=(i?'<div class="ar"><i></i></div>':'')+'<div class="nd">'+icon(ic[i],"var(--c)")+'<b>'+esc(n[i][0])+'</b><small>'+esc(n[i][1])+'</small></div>'}
   h+='</div><div class="peek"><small id="pl"></small><span id="pt"></span></div><div class="dotsr"><i></i><i></i><i></i></div>';
   an.innerHTML=h;
@@ -995,27 +1111,29 @@ function openM(p,L){
 function closeM(){stopStory();md.classList.remove("open");md.setAttribute("aria-hidden","true");if(lastF)lastF.focus()}
 document.getElementById("x").addEventListener("click",closeM);
 md.addEventListener("click",function(e){if(e.target===md)closeM()});
-document.addEventListener("keydown",function(e){if(e.key==="Escape")closeM()});
+document.addEventListener("keydown",function(e){
+  if(!md.classList.contains("open"))return;
+  if(e.key==="Escape"){closeM();return}
+  if(e.key==="Tab"){
+    var focusable=Array.prototype.slice.call(md.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),textarea:not([disabled]),select:not([disabled]),[tabindex]:not([tabindex="-1"])')).filter(function(el){return el.offsetParent!==null});
+    if(!focusable.length)return;
+    var first=focusable[0],last=focusable[focusable.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+  }
+});
 
 /* marquee + toolbox */
 var TOOLS=["Google Sheets","Apps Script","Advanced Excel","Power Query","Pivot Tables","Macros","AppSheet","SQL","Python","Power BI","DAX","HTML","CSS","JavaScript","Node.js","React","MySQL","Three.js","Gemini API","Twilio","Meta WhatsApp Cloud API"];
 var trk=document.getElementById("trk"),tb=document.getElementById("toolbox");
 var row="";TOOLS.forEach(function(t){row+="<span>"+esc(t)+"</span>"});
 trk.innerHTML=row+row;
-TOOLS.filter(function(t){return ["Power Query","SQL","Python","Power BI","DAX","Macros","Pivot Tables"].indexOf(t)<0}).forEach(function(t){var s=document.createElement("span");s.textContent=t;tb.appendChild(s)});
-
-/* stats count-up */
-document.querySelectorAll(".stat b").forEach(function(b){if(b.dataset.to==="PCOUNT")b.dataset.to=P.length});
-function count(b){
-  var to=+b.dataset.to,suf=b.dataset.suf||"",t0=null;
-  function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/1500,1),e=1-Math.pow(1-k,3);b.innerHTML=Math.round(to*e)+(suf?"<sup>"+suf+"</sup>":"");if(k<1)requestAnimationFrame(step)}
-  requestAnimationFrame(step);
-}
+TOOLS.forEach(function(t){var s=document.createElement("span");s.textContent=t;tb.appendChild(s)});
 
 /* header, reveals */
 var hd=document.getElementById("hd"),fabTop=document.getElementById("fabTop"),bg=document.getElementById("bg"),menu=document.getElementById("menu");
 function onS(){hd.classList.toggle("solid",window.scrollY>40);fabTop.classList.toggle("on",window.scrollY>700)}
-function setMenu(o){menu.classList.toggle("open",o);bg.classList.toggle("on",o);bg.setAttribute("aria-expanded",o?"true":"false");menu.setAttribute("aria-hidden",o?"false":"true");document.body.style.overflow=o?"hidden":""}
+function setMenu(o){menu.classList.toggle("open",o);bg.classList.toggle("on",o);bg.setAttribute("aria-expanded",o?"true":"false");bg.setAttribute("aria-label",o?"Close menu":"Open menu");menu.setAttribute("aria-hidden",o?"false":"true");document.body.style.overflow=o?"hidden":"";if(o){var first=menu.querySelector("a");if(first)first.focus()}else if(document.activeElement&&menu.contains(document.activeElement)){bg.focus()}}
 bg.addEventListener("click",function(){setMenu(!menu.classList.contains("open"))});
 menu.addEventListener("click",function(e){if(e.target.tagName==="A")setMenu(false)});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
@@ -1024,9 +1142,8 @@ window.addEventListener("scroll",onS,{passive:true});onS();
 (function(){
   var els=document.querySelectorAll(".rv,.rvl,.line-grow");
   var red=window.matchMedia("(prefers-reduced-motion:reduce)").matches;
-  function fin(){document.querySelectorAll(".stat b").forEach(function(b){b.innerHTML=b.dataset.to+(b.dataset.suf?"<sup>"+b.dataset.suf+"</sup>":"")})}
-  if(!window.IntersectionObserver||red){els.forEach(function(e){e.classList.add("in")});fin();return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");var b=e.target.querySelector&&e.target.querySelector("b[data-to]");if(b)count(b);io.unobserve(e.target)}})},{threshold:.12});
+  if(!window.IntersectionObserver||red){els.forEach(function(e){e.classList.add("in")});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(e){io.observe(e)});
 })();
 
@@ -1228,7 +1345,7 @@ window.addEventListener("scroll",onS,{passive:true});onS();
     ctx.fillStyle="#FFD166";ctx.beginPath();ctx.arc(36,20,5,0,7);ctx.fill();
     ctx.fillStyle="#3DDC97";ctx.beginPath();ctx.arc(54,20,5,0,7);ctx.fill();
     ctx.fillStyle="#9fb4c6";ctx.fillText(FILES[fi].name,80,21);
-    ctx.fillStyle=C.acc;ctx.fillText("AI-Driven Application Development...",W-ctx.measureText("AI-Driven Application Development...").width-18,21);
+    ctx.fillStyle=C.acc;ctx.fillText("Live code preview",W-ctx.measureText("Live code preview").width-18,21);
     /* code */
     var f=FILES[fi],lines=done.slice();
     if(li2<f.code.length)lines.push(f.code[li2].slice(0,ci));
@@ -1263,6 +1380,22 @@ window.addEventListener("scroll",onS,{passive:true});onS();
   window.addEventListener("resize",function(){size();if(red)draw()});
   if(window.IntersectionObserver)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(cv);
   if(document.fonts&&document.fonts.load){document.fonts.load("14px JetBrains Mono").then(init,init)}else init();
+})();
+
+/* Static-host contact form: prepares an email; no server or third-party collection. */
+(function(){
+  var form=document.getElementById("contactForm");
+  if(!form)return;
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!form.reportValidity())return;
+    var data=new FormData(form);
+    var subject="Portfolio enquiry from "+String(data.get("name")).trim();
+    var body="Name: "+String(data.get("name")).trim()+"\nEmail: "+String(data.get("email")).trim()+"\n\nProject details:\n"+String(data.get("message")).trim();
+    var url="mailto:Sonusah324@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+    window.location.href=url;
+    document.getElementById("formNote").textContent="Your email application should open with the enquiry prepared. Please review and send it there.";
+  });
 })();
 </script>
 
